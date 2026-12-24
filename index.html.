@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+            color: #222;
+            text-align: center;
+        }
+        header {
+            background: #172554;
+            color: white;
+            padding: 50px 20px;
+        }
+        section {
+            padding: 30px 20px;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hello, I'm Your Name</h1>
+    <p>Web Developer | Student | Programmer</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>Welcome to my portfolio! I'm passionate about technology and coding.</p>
+</section>
+
+<section>
+    <h2>My Skills</h2>
+    <p>HTML | CSS | JavaScript | Python</p>
+</section>
+
+<section>
+    <h2>My Projects</h2>
+    <p>Project 1 - My First Website</p>
+    <p>Project 2 - Personal Portfolio</p>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <p>Email: yourmail@example.com</p>
+    <a href="https://github.com/yourusername">My GitHub</a>
+</section>
+
+</body>
+</html>
